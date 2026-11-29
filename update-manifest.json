@@ -1,32 +1,32 @@
 {
   "schema": "nanjing-update-manifest-v1",
-  "publishedAt": "2026-11-29T14:05:00Z",
-  "appVersion": "0.2.1",
-  "appBuildId": "20261129-v021-release-1",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.2.1",
+  "publishedAt": "2026-11-29T18:18:00Z",
+  "appVersion": "0.2.2",
+  "appBuildId": "20261130-v022-hotfix-1",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.2.2",
   "engineVersion": "0.1.0-unified-engine-cohort-1",
   "enginePackVersion": "0.4.2-profiled-16gb-40-h3-vdn-memory1",
-  "engineUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.2.1",
+  "engineUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.2.2",
   "workflowPatchVersion": "0.1.1-wf-20261129",
-  "workflowPatchUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.1/NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip",
+  "workflowPatchUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.2/NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip",
   "minAppVersion": "0.2.1",
-  "notes": "v0.2.1：独立主程序与三层独立引擎架构首版；含方案 A 玄瓷墨韵深色模式、无外环方案 B 灵动助手、星流实时计费回执与双通道版本检测。",
+  "notes": "v0.2.2 热修：修复视频增强等工具节点待处理时出现两个相同视频竖排显示及结果区控制条隐藏问题（保留对比节点双栏显示）；完全兼容既有 20 卷独立工具引擎包（档位 A）与 v0.2.1 全部功能。",
   "assets": [
     {
-      "name": "NanjingAICanvas-0.2.1-x64-setup.exe",
-      "displayName": "南京AI画布_0.2.1_x64-setup.exe",
+      "name": "NanjingAICanvas-0.2.2-x64-setup.exe",
+      "displayName": "南京AI画布_0.2.2_x64-setup.exe",
       "kind": "app-installer-nsis",
-      "bytes": 476262363,
-      "sha256": "f76cebc3947a291727944cf6b5eac6f3a73432feaaddd8333d008bb4d128cd24",
-      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.1/NanjingAICanvas-0.2.1-x64-setup.exe"
+      "bytes": 476262476,
+      "sha256": "3a821bd1783067fbf6ccab406dcb126d2d9b9e6b5dc6c204a179b0a705612b11",
+      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.2/NanjingAICanvas-0.2.2-x64-setup.exe"
     },
     {
-      "name": "NanjingAICanvas-0.2.1-x64-portable.zip",
-      "displayName": "南京AI画布_0.2.1_x64_绿色免安装版.zip",
+      "name": "NanjingAICanvas-0.2.2-x64-portable.zip",
+      "displayName": "南京AI画布_0.2.2_x64_绿色免安装版.zip",
       "kind": "app-portable-zip",
-      "bytes": 480352395,
-      "sha256": "a36d79720152cef6bcb7ba804136a7f5add43dbfd9fbbf71c6b09400f2afe38c",
-      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.1/NanjingAICanvas-0.2.1-x64-portable.zip"
+      "bytes": 478985893,
+      "sha256": "e3aea77ce20e4707ab1627b12d16326e8bdffeac99cf2b4d6c94ef1b7aaae580",
+      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.2/NanjingAICanvas-0.2.2-x64-portable.zip"
     },
     {
       "name": "NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip",
@@ -34,7 +34,7 @@
       "kind": "engine-l2-orchestration-patch",
       "bytes": 812507,
       "sha256": "dc83371126187fb4eac0c8a8baaa6eda8ef7d7cc50a33714a5e37ea011f05d66",
-      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.1/NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip"
+      "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.2.2/NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip"
     }
   ]
 }

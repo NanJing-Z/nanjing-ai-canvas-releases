@@ -1,3 +1,3 @@
-f76cebc3947a291727944cf6b5eac6f3a73432feaaddd8333d008bb4d128cd24 *NanjingAICanvas-0.2.1-x64-setup.exe
-a36d79720152cef6bcb7ba804136a7f5add43dbfd9fbbf71c6b09400f2afe38c *NanjingAICanvas-0.2.1-x64-portable.zip
-dc83371126187fb4eac0c8a8baaa6eda8ef7d7cc50a33714a5e37ea011f05d66 *NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip
+3a821bd1783067fbf6ccab406dcb126d2d9b9e6b5dc6c204a179b0a705612b11  NanjingAICanvas-0.2.2-x64-setup.exe
+e3aea77ce20e4707ab1627b12d16326e8bdffeac99cf2b4d6c94ef1b7aaae580  NanjingAICanvas-0.2.2-x64-portable.zip
+dc83371126187fb4eac0c8a8baaa6eda8ef7d7cc50a33714a5e37ea011f05d66  NanjingAICanvas-Engine-L2-Patch-v0.1.1-wf-20261129.zip
