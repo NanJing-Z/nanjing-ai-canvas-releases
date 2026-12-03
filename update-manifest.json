@@ -1,12 +1,12 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.2.5",
-  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.2.5/NanjingAICanvas-0.2.5-x64-setup.exe",
-  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.2.5/NanjingAICanvas-0.2.5-x64-portable.zip",
-  "appSha256": "8e097b8646eea634d30a27cb51a8d8a5d21a5e89fd16227bb31ba7144c73ef5b",
-  "appPortableSha256": "29294a94598c0431fe1d979ebd2be5271421ebf2ffdf36aa28f603c68fa8eff5",
-  "engineVersion": "0.2.5",
-  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.2.5/",
+  "appVersion": "0.3.0",
+  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.0/NanjingAICanvas-0.3.0-x64-setup.exe",
+  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.0/NanjingAICanvas-0.3.0-x64-portable.zip",
+  "appSha256": "09bb7c1a47abae741683f4e502ff9995bace68ec8abc64281aa43c0b1f545434",
+  "appPortableSha256": "ee7386a656768c10183dd2c7fe3cc2a779392565700c027c651790634c0411d7",
+  "engineVersion": "0.3.0",
+  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
   "toolEngineManifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
   "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
@@ -16,17 +16,17 @@
   "minAppVersion": "0.2.1",
   "subpacks": {
     "tools": {
-      "version": "0.2.5",
+      "version": "0.3.0",
       "cohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
-      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.2.5/",
+      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
       "manifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
-      "minAppVersion": "0.2.5",
-      "notes": "v0.2.5 工具引擎全面升级（22 个模块含共享底座）：新增 Kandinsky ImageSR 2.0 图片超分、RMBG 3.0 旗舰抠图、RelayVSR 原生 4x 与 Kandinsky VSR 2.0 视频超分、RIFE 4.25 内联补帧，正式淘汰 FlashVSR v1.1，全槽位单归属热插拔就绪；旧引擎可一键增量更新核心底座。"
+      "minAppVersion": "0.3.0",
+      "notes": "v0.3.0 工具引擎全面升级（23 个按需模块含共享底座）：新增 Unlimited-SVG（Q8_0）AI 语义转矢量与 BEN3 极速抠图（正式替代 RMBG 2.0）；支持从 v0.2.5 一键增量升级核心底座。"
     },
     "generation": null
   },
   "mirrors": [],
-  "publishedAt": "2026-12-02T16:10:03Z",
-  "notes": "v0.2.5 正式版：工具引擎 1A 架构与热插拔全面就绪（新增 Kandinsky ImageSR 2.0、RMBG 3.0、RelayVSR x4、Kandinsky VSR 2.0 与 RIFE 4.25，淘汰 FlashVSR v1.1）；上浮工具栏减负整合统一修图工作台；新增 Drama3 本地配音与显存自动回收；支持旧版引擎增量补全底座与直连三欧香港节点。"
+  "publishedAt": "2026-12-03T14:05:20Z",
+  "notes": "v0.3.0 正式版：整合 Unlimited-SVG AI 语义转矢量、BEN3 极速通用抠图（替代 RMBG 2.0）及生成引擎 v0.3.0 全量收口；工具引擎扩编至 23 个按需模块，支持 v0.2.5 一键增量更新。"
 }
