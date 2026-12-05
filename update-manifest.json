@@ -1,10 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.1",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.1/NanjingAICanvas-0.3.1-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.1/NanjingAICanvas-0.3.1-x64-portable.zip",
-  "appSha256": "18207902bcfa78f1eefce62e95a73cfc946b200b7113f5c780b7815b55c469ce",
-  "appPortableSha256": "b960455b4973347f29444554ab6beaef740c3adb2efaf877f7c94ddbe1dc6bfe",
+  "appVersion": "0.3.2",
+  "appSha256": "24f2932508370692900f2dcd72176ef779d82cfed108ee7295593e5f1c489734",
+  "appPortableSha256": "3c4624876f3b8e0b3e86965821b05df5f597c813508f6f311fa21d6eb5f27ce4",
   "engineVersion": "0.3.0",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -22,11 +20,26 @@
       "manifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "minAppVersion": "0.3.0",
-      "notes": "v0.3.0 工具引擎全面升级（23 个按需模块含共享底座）：新增 Unlimited-SVG（Q8_0）AI 语义转矢量与 BEN3 极速抠图（正式替代 RMBG 2.0）；支持从 v0.2.5 一键增量升级核心底座。"
+      "notes": "v0.3.0 工具引擎全面升级（23 个按需模块含共享底座）：新增 Unlimited-SVG（Q8_0）与 BEN3 抠图，支持从 v0.2.5 一键增量升级。"
     },
     "generation": null
   },
+  "generationManualDistribution": {
+    "status": "placeholder",
+    "version": "0.3.0",
+    "title": "生成子包（16GB+ 显存本地 ComfyUI 生成引擎）",
+    "summary": "涵盖 17 套高级生图与视频本地工作流，适合 16GB 及以上 NVIDIA 显存用户网盘手动下载导入；零显卡用户无需下载。",
+    "packageSizeText": "约 309 GiB",
+    "minVramGb": 16,
+    "workflowsCount": 17,
+    "downloadUrl": "",
+    "extractCode": "",
+    "instructionsUrl": "https://astraxingliu.com/canvas#generation-engine",
+    "updatedAt": "2026-12-06"
+  },
   "mirrors": [],
-  "publishedAt": "2026-12-05T07:13:00Z",
-  "notes": "v0.3.1 正式版（构建号 20261205-v031-1）：V4 全栈质量与稳定性加固，统一设置面板（6 大分组）与玄瓷墨韵深色/浅色视觉校准，新增 AGPL-3.0 关于与开源许可弹窗及 163 联系渠道迁移，强化 2000 资产冷启动 LRU 缓存、Windows Defender 写入退避重试与单实例锁。"
+  "publishedAt": "2026-12-05T21:05:44Z",
+  "notes": "v0.3.2 正式版（构建号 20261206-v032-1）：与星流 API 深度整合，新增设置页一键连接星流并可随时取消授权、无后台轮询积分余额与近 7 日用量显示、余额不足直达兑换入口，内置官方 7zr.exe 解压器并支持按需安装工具引擎后自动挂载目录。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.2/NanjingAICanvas-0.3.2-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.2/NanjingAICanvas-0.3.2-x64-portable.zip"
 }
