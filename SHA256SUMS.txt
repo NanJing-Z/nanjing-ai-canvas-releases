@@ -1,3 +1,3 @@
-24f2932508370692900f2dcd72176ef779d82cfed108ee7295593e5f1c489734  NanjingAICanvas-0.3.2-x64-setup.exe
-3c4624876f3b8e0b3e86965821b05df5f597c813508f6f311fa21d6eb5f27ce4  NanjingAICanvas-0.3.2-x64-portable.zip
-d32a7dd39e89ac3bbec22e3033e10f1e8bec8ad42fb26c73184d6dc1e65bcc9c  NanjingAICanvas-0.3.2-application-source.zip
+6238c974a3bedf0b0121f4b069bde0bfadaa8b2ddcb0ccf0669b7f1ae71f2ceb  NanjingAICanvas-0.3.3-x64-setup.exe
+d0b26c75cfe56ee25e5dfd1d3d18e4442ed10289673ebb91a2713f22d64e373c  NanjingAICanvas-0.3.3-x64-portable.zip
+a96bf71f895561e464cc7d6eb5dceaf1cbf083a5ac6b0d19176c0db044f72b49  NanjingAICanvas-0.3.3-application-source.zip
