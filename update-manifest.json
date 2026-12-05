@@ -1,10 +1,10 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.0",
-  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.0/NanjingAICanvas-0.3.0-x64-setup.exe",
-  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.0/NanjingAICanvas-0.3.0-x64-portable.zip",
-  "appSha256": "09bb7c1a47abae741683f4e502ff9995bace68ec8abc64281aa43c0b1f545434",
-  "appPortableSha256": "ee7386a656768c10183dd2c7fe3cc2a779392565700c027c651790634c0411d7",
+  "appVersion": "0.3.1",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.1/NanjingAICanvas-0.3.1-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.1/NanjingAICanvas-0.3.1-x64-portable.zip",
+  "appSha256": "18207902bcfa78f1eefce62e95a73cfc946b200b7113f5c780b7815b55c469ce",
+  "appPortableSha256": "b960455b4973347f29444554ab6beaef740c3adb2efaf877f7c94ddbe1dc6bfe",
   "engineVersion": "0.3.0",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -27,6 +27,6 @@
     "generation": null
   },
   "mirrors": [],
-  "publishedAt": "2026-12-03T14:05:20Z",
-  "notes": "v0.3.0 正式版：整合 Unlimited-SVG AI 语义转矢量、BEN3 极速通用抠图（替代 RMBG 2.0）及生成引擎 v0.3.0 全量收口；工具引擎扩编至 23 个按需模块，支持 v0.2.5 一键增量更新。"
+  "publishedAt": "2026-12-05T07:13:00Z",
+  "notes": "v0.3.1 正式版（构建号 20261205-v031-1）：V4 全栈质量与稳定性加固，统一设置面板（6 大分组）与玄瓷墨韵深色/浅色视觉校准，新增 AGPL-3.0 关于与开源许可弹窗及 163 联系渠道迁移，强化 2000 资产冷启动 LRU 缓存、Windows Defender 写入退避重试与单实例锁。"
 }
