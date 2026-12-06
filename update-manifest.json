@@ -1,10 +1,10 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.3",
-  "appSha256": "6238c974a3bedf0b0121f4b069bde0bfadaa8b2ddcb0ccf0669b7f1ae71f2ceb",
-  "appPortableSha256": "d0b26c75cfe56ee25e5dfd1d3d18e4442ed10289673ebb91a2713f22d64e373c",
-  "engineVersion": "0.3.0",
-  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
+  "appVersion": "0.3.4",
+  "appSha256": "b5fca574398e583ce4dc1cc343999f859469c9604bbca5f69f9d35d9db9d614c",
+  "appPortableSha256": "ba25b4b6c5f2bf35ee679a00d08c6cdb9f632380920ea4380f8235f8572dd3d6",
+  "engineVersion": "0.3.4",
+  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
   "toolEngineManifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
   "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
@@ -14,13 +14,13 @@
   "minAppVersion": "0.2.1",
   "subpacks": {
     "tools": {
-      "version": "0.3.0",
+      "version": "0.3.4",
       "cohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
-      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.0/",
+      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
       "manifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
-      "minAppVersion": "0.3.0",
-      "notes": "v0.3.0 工具引擎全面升级（23 个按需模块含共享底座）：新增 Unlimited-SVG（Q8_0）与 BEN3 抠图，支持从 v0.2.5 一键增量升级。"
+      "minAppVersion": "0.3.4",
+      "notes": "v0.3.4 工具引擎升级（22 个按需模块含共享底座）：帧插值换装 RIFE 4.26 并下线 GIMM-VFI、图像深度升级 DA3-Mono-Large、CPU 离线字幕升级 Fun-ASR-Nano INT8、图层转 PSD 升级 Ming-Image 0.2 Design-Layer，支持从 v0.3.0 增量升级。"
     },
     "generation": null
   },
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-06"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-05T21:59:48Z",
-  "notes": "v0.3.3 热更版（构建号 20261206-v033-1）：修复画布节点聚合连接端口被卡片视觉层遮挡导致的连线点击与拖拽失效问题，完整包含 v0.3.2 星流 API 深度整合、积分余额与近 7 日用量查看及内置官方 7zr.exe 自动挂载能力。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.3/NanjingAICanvas-0.3.3-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.3/NanjingAICanvas-0.3.3-x64-portable.zip"
+  "publishedAt": "2026-12-06T13:35:51Z",
+  "notes": "v0.3.4 正式版（构建号 20261206-v034-2）：全面接入工具引擎四组升级（RIFE 4.26 补帧、DA3-Mono-Large 图像深度、Fun-ASR-Nano INT8 离线字幕、Ming-Image 0.2 Design-Layer 2-6 层智能拆层转 PSD），完善 v0.3.0 至 v0.3.4 增量升级校验并继承 v0.3.3 端口连线修复与星流 API 整合。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.4/NanjingAICanvas-0.3.4-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.4/NanjingAICanvas-0.3.4-x64-portable.zip"
 }
