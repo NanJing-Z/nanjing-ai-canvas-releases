@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.5",
-  "appSha256": "81974375e06c940aa5fa93f971c86833b14e4f314420be4f9524ab5f84e0cff6",
-  "appPortableSha256": "b721125115af2d015bcdf7893c0126333dd55e0304bb03ff3b674089a5923ba4",
+  "appVersion": "0.3.6",
+  "appSha256": "7b1b2b186c4279a89b8ea39915d60181faef0214a1da408c5704cd86612eee19",
+  "appPortableSha256": "a2a3f0f855b2a70b446c05b955af4c23f01453ced72eebfdff6263a996aa5b99",
   "engineVersion": "0.3.4",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-06"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-10T14:54:45Z",
-  "notes": "v0.3.5 正式版（构建号 20261210-v035-1）：同步星流 API 现网生图与视频规格契约（新增 Seedance 2.5、Kling 4.0、Muse Image/Video 等并切默认视频路由至 Seedance 2.5，自动下架 31 款退役旧型号），修复伪装扩展名参考图魔数 MIME 识别与细化 7 类计费/路由诊断码，加固新窗口外链系统浏览器跳转与剪贴板兜底，并合入本机多人对白、WebGL2 调色与界面交互优化。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.5/NanjingAICanvas-0.3.5-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.5/NanjingAICanvas-0.3.5-x64-portable.zip"
+  "publishedAt": "2026-12-10T16:41:51Z",
+  "notes": "v0.3.6 紧急修复版（构建号 20261211-v036-1）：切换默认视频模型至现网全通的 Seedance 2.0 Fast 并校准视频积分估算；修复星流模型目录保存嵌套深度拦截导致的 38 项模型无法勾选与同步失败；修复失败节点点击空白处误弹诊断窗与未勾选行灰显误导；独立对话大模型直连优化提示词，解除 Agent 与 Skill 强绑定。",
+  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.6/NanjingAICanvas-0.3.6-x64-setup.exe",
+  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.6/NanjingAICanvas-0.3.6-x64-portable.zip"
 }
