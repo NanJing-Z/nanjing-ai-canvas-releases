@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.6",
-  "appSha256": "7b1b2b186c4279a89b8ea39915d60181faef0214a1da408c5704cd86612eee19",
-  "appPortableSha256": "a2a3f0f855b2a70b446c05b955af4c23f01453ced72eebfdff6263a996aa5b99",
+  "appVersion": "0.3.9",
+  "appSha256": "39a7fcc9b7beaa092d122bffa3c3ae0250b8f1419f508a8904b3deab2fdb3767",
+  "appPortableSha256": "76ee67e25f5d30abcab2b331be4372e35a35bbd807fbc14cf8b092569629dce5",
   "engineVersion": "0.3.4",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-06"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-10T16:41:51Z",
-  "notes": "v0.3.6 紧急修复版（构建号 20261211-v036-1）：切换默认视频模型至现网全通的 Seedance 2.0 Fast 并校准视频积分估算；修复星流模型目录保存嵌套深度拦截导致的 38 项模型无法勾选与同步失败；修复失败节点点击空白处误弹诊断窗与未勾选行灰显误导；独立对话大模型直连优化提示词，解除 Agent 与 Skill 强绑定。",
-  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.6/NanjingAICanvas-0.3.6-x64-setup.exe",
-  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.6/NanjingAICanvas-0.3.6-x64-portable.zip"
+  "publishedAt": "2026-12-11T06:31:42Z",
+  "notes": "v0.3.9 应用内更新进度条版（构建号 20261211-v039-1）：设置左下角版本卡片点击后在卡片内直接下载安装包并展示实时百分比、速率、取消与 SHA-256 校验，下载完成后一键启动安装程序，不再跳转外部浏览器；包含 v0.3.8 全部 136 项 UI 升级与星流新模型协议。",
+  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.9/NanjingAICanvas-0.3.9-x64-setup.exe",
+  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.9/NanjingAICanvas-0.3.9-x64-portable.zip"
 }
