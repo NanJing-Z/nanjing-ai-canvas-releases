@@ -1,10 +1,10 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.9",
-  "appSha256": "39a7fcc9b7beaa092d122bffa3c3ae0250b8f1419f508a8904b3deab2fdb3767",
-  "appPortableSha256": "76ee67e25f5d30abcab2b331be4372e35a35bbd807fbc14cf8b092569629dce5",
-  "engineVersion": "0.3.4",
-  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
+  "appVersion": "0.3.12",
+  "appSha256": "2bfc094510e917b8bd7a322d6ef807857fe0d66d00da7059d167e7e8f853ea9b",
+  "appPortableSha256": "64aac4c977a984c75fef3ea1440f2a0e669ca2574ebd64197fcbf59bd020964a",
+  "engineVersion": "0.3.5",
+  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
   "toolEngineManifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
   "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
@@ -14,32 +14,32 @@
   "minAppVersion": "0.2.1",
   "subpacks": {
     "tools": {
-      "version": "0.3.4",
+      "version": "0.3.5",
       "cohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
-      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.4/",
+      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
       "manifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
-      "minAppVersion": "0.3.4",
-      "notes": "v0.3.4 工具引擎升级（22 个按需模块含共享底座）：帧插值换装 RIFE 4.26 并下线 GIMM-VFI、图像深度升级 DA3-Mono-Large、CPU 离线字幕升级 Fun-ASR-Nano INT8、图层转 PSD 升级 Ming-Image 0.2 Design-Layer，支持从 v0.3.0 增量升级。"
+      "minAppVersion": "0.3.12",
+      "notes": "v0.3.5 引擎核心增量升级（需主程序 >= v0.3.12）：同步 16GB 真源 28 工作流适配器与执行器、补签 54 份回执 exFAT 免疫 sampleSha256（卸载规划 <1.5s）、零 .pyc 与 RT-P0-01 清单兼容；其余 21 个 v0.3.4 工具模块保持不变。"
     },
     "generation": null
   },
   "generationManualDistribution": {
     "status": "placeholder",
-    "version": "0.3.0",
+    "version": "0.3.4",
     "title": "生成子包（16GB+ 显存本地 ComfyUI 生成引擎）",
-    "summary": "涵盖 17 套高级生图与视频本地工作流，适合 16GB 及以上 NVIDIA 显存用户网盘手动下载导入；零显卡用户无需下载。",
-    "packageSizeText": "约 309 GiB",
+    "summary": "涵盖 28 套本地生图、视频与音频工作流（35 卷分包，解压约 347.50 GiB），适合拥有 16GB 及以上 NVIDIA 显存的用户按需网盘下载导入；零显卡用户无需下载，连接星流 API 即可直接使用云端多模态模型。",
+    "packageSizeText": "约 347.50 GiB",
     "minVramGb": 16,
-    "workflowsCount": 17,
+    "workflowsCount": 28,
     "downloadUrl": "",
     "extractCode": "",
     "instructionsUrl": "https://astraxingliu.com/canvas#generation-engine",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-13"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-11T06:31:42Z",
-  "notes": "v0.3.9 应用内更新进度条版（构建号 20261211-v039-1）：设置左下角版本卡片点击后在卡片内直接下载安装包并展示实时百分比、速率、取消与 SHA-256 校验，下载完成后一键启动安装程序，不再跳转外部浏览器；包含 v0.3.8 全部 136 项 UI 升级与星流新模型协议。",
-  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.9/NanjingAICanvas-0.3.9-x64-setup.exe",
-  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.9/NanjingAICanvas-0.3.9-x64-portable.zip"
+  "publishedAt": "2026-12-13T09:42:00Z",
+  "notes": "v0.3.12 零缺陷架构收敛版（构建号 20261213-v0312-1）：① 全面加固云端计费总闸（AuthorizedBillingGateway、402/503 清晰分离、防双击双扣与 Idempotency-Key）；② 100+ 节点流畅持久化（2 路视频解码 LRU、零 OOM 迁盘、全局模态快捷键焦点隔离与 WebGL/3D/PSD 显存治理）；③ 本机引擎零弹窗 DXGI+NVML 硬件检测、内置 7zr.exe 解压器、nanjing-cli.exe 控制台垫片与 54 份回执秒级卸载规划；④ Photoshop UXP v0.3.0 与 Blender 4.2–5.2 LTS 自动识别、双场景安全覆盖升级钩子（/WAIT_PID 与文件占用重试引导）及全链路安全脱敏/SSRF/UNC 守卫。",
+  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.12/NanjingAICanvas-0.3.12-x64-setup.exe",
+  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.12/NanjingAICanvas-0.3.12-x64-portable.zip"
 }
