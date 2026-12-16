@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.12",
-  "appSha256": "2bfc094510e917b8bd7a322d6ef807857fe0d66d00da7059d167e7e8f853ea9b",
-  "appPortableSha256": "64aac4c977a984c75fef3ea1440f2a0e669ca2574ebd64197fcbf59bd020964a",
+  "appVersion": "0.3.13",
+  "appSha256": "465096eb4a127a42c8e3b5fde45fc8853127526a6e11b86efd2728b1d762c5a8",
+  "appPortableSha256": "bb5b271679e828146145769b13b04d94da776aa6dd3b80c3e7800dee3341543b",
   "engineVersion": "0.3.5",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -35,11 +35,11 @@
     "downloadUrl": "",
     "extractCode": "",
     "instructionsUrl": "https://astraxingliu.com/canvas#generation-engine",
-    "updatedAt": "2026-12-13"
+    "updatedAt": "2026-12-17"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-13T09:42:00Z",
-  "notes": "v0.3.12 零缺陷架构收敛版（构建号 20261213-v0312-1）：① 全面加固云端计费总闸（AuthorizedBillingGateway、402/503 清晰分离、防双击双扣与 Idempotency-Key）；② 100+ 节点流畅持久化（2 路视频解码 LRU、零 OOM 迁盘、全局模态快捷键焦点隔离与 WebGL/3D/PSD 显存治理）；③ 本机引擎零弹窗 DXGI+NVML 硬件检测、内置 7zr.exe 解压器、nanjing-cli.exe 控制台垫片与 54 份回执秒级卸载规划；④ Photoshop UXP v0.3.0 与 Blender 4.2–5.2 LTS 自动识别、双场景安全覆盖升级钩子（/WAIT_PID 与文件占用重试引导）及全链路安全脱敏/SSRF/UNC 守卫。",
-  "appUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.12/NanjingAICanvas-0.3.12-x64-setup.exe",
-  "appPortableUrl": "https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.12/NanjingAICanvas-0.3.12-x64-portable.zip"
+  "publishedAt": "2026-12-16T18:26:00Z",
+  "notes": "v0.3.13 南京 V17 全量接入与交互重塑版（构建号 20261217-v0313-1）：① 实装南京 V17 特制节点 4 大场景与 16GB 引擎适配器、内置 0 付费甩镜头一键复刻模板 v4.1 及 9 项小白 UX 修复；② 极简贴底纯白液态视频播放控件与两段式竖向弹性音量条，彻底修复进度条拖动断流与全屏误关，节点/滑块拖动全程保持正常箭头光标；③ Seedance 2.5/2.0 模型去重、1400×900 主窗与居中紧凑工作台顶栏、连线花瓣断开、风格化 LoRA 硬过滤及画布总览 LOD 性能优化。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.13/NanjingAICanvas-0.3.13-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.13/NanjingAICanvas-0.3.13-x64-portable.zip"
 }
