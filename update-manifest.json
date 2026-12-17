@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.13",
-  "appSha256": "465096eb4a127a42c8e3b5fde45fc8853127526a6e11b86efd2728b1d762c5a8",
-  "appPortableSha256": "bb5b271679e828146145769b13b04d94da776aa6dd3b80c3e7800dee3341543b",
+  "appVersion": "0.3.14",
+  "appSha256": "4430bcc2976eb9cc2a0e2c058056b3390a8c7c8722d8f04f60e447d26ba15232",
+  "appPortableSha256": "d29e3c5f666fbe4cc3a334457b3e8008c2f0a2d487b9df69a988ba3e82d86117",
   "engineVersion": "0.3.5",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-17"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-16T18:26:00Z",
-  "notes": "v0.3.13 南京 V17 全量接入与交互重塑版（构建号 20261217-v0313-1）：① 实装南京 V17 特制节点 4 大场景与 16GB 引擎适配器、内置 0 付费甩镜头一键复刻模板 v4.1 及 9 项小白 UX 修复；② 极简贴底纯白液态视频播放控件与两段式竖向弹性音量条，彻底修复进度条拖动断流与全屏误关，节点/滑块拖动全程保持正常箭头光标；③ Seedance 2.5/2.0 模型去重、1400×900 主窗与居中紧凑工作台顶栏、连线花瓣断开、风格化 LoRA 硬过滤及画布总览 LOD 性能优化。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.13/NanjingAICanvas-0.3.13-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.13/NanjingAICanvas-0.3.13-x64-portable.zip"
+  "publishedAt": "2026-12-17T02:12:00Z",
+  "notes": "v0.3.14 首次引导兜底与全界面自适应缩放版（构建号 20261217-v0314-1）：① 彻底修复新机点击「同意并继续」后跳过存放目录设置的问题；② 全界面两级自适应缩放（顶栏、项目切换、窗控、缩放条、通知/异常气泡、节点工具条、Composer 与模型选单），空画布引导区水平居中略微上移，杜绝保存异常气泡窄条堆叠；③ 工具子菜单诚实标注未安装本机工具，超分/抠图/图层节点与 Composer 均新增直达设置入口，节点悬浮工具条随画布缩放平滑缩小。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.14/NanjingAICanvas-0.3.14-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.14/NanjingAICanvas-0.3.14-x64-portable.zip"
 }
