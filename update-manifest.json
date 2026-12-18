@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.15",
-  "appSha256": "0bc54ef1a221bf11954e4eff4a016c2a60021899557353038ec65ea6d95e34a8",
-  "appPortableSha256": "48e60db821d2d6aa33da10d0fea4ed402ed4bc359e107dc8f717df305542e8bd",
+  "appVersion": "0.3.16",
+  "appSha256": "855363dfbd4c5bcda28df62f7683d746283f2a99db163749f0372b9cc8755919",
+  "appPortableSha256": "1bb4780ecf59e901ee37de6a16f2f3c32b57d79d7ea62e772a0e351f41e88638",
   "engineVersion": "0.3.5",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -28,18 +28,18 @@
     "status": "placeholder",
     "version": "0.3.4",
     "title": "生成子包（16GB+ 显存本地 ComfyUI 生成引擎）",
-    "summary": "涵盖 28 套本地生图、视频与音频工作流（35 卷分包，解压约 347.50 GiB），适合拥有 16GB 及以上 NVIDIA 显存的用户按需网盘下载导入；零显卡用户无需下载，连接星流 API 即可直接使用云端多模态模型。",
-    "packageSizeText": "约 347.50 GiB",
+    "summary": "涵盖 28 套本地生图、视频与音频工作流（44 卷分包，解压约 439.94 GiB），适合拥有 16GB 及以上 NVIDIA 显存的用户按需网盘下载导入；零显卡用户无需下载，连接星流 API 即可直接使用云端多模态模型。",
+    "packageSizeText": "约 439.94 GiB",
     "minVramGb": 16,
     "workflowsCount": 28,
     "downloadUrl": "",
     "extractCode": "",
     "instructionsUrl": "https://astraxingliu.com/canvas#generation-engine",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-18T02:16:06Z",
-  "notes": "v0.3.15 普通图片、视频、音频节点点击生成后直接提交，付费模型请先查看积分估算。视频估算随时长更新，修正模型列表、实扣显示与本机引擎自动检索。批量和外部控制仍保留原有确认流程。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.15/NanjingAICanvas-0.3.15-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.15/NanjingAICanvas-0.3.15-x64-portable.zip"
+  "publishedAt": "2026-12-18T23:49:17Z",
+  "notes": "v0.3.16 运行记录按画布隔离，可删除已结束的记录。视频回传暂时失败时会自动重查原任务并继续保存，恢复不会重复提交。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.16/NanjingAICanvas-0.3.16-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.16/NanjingAICanvas-0.3.16-x64-portable.zip"
 }
