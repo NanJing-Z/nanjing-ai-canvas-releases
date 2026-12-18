@@ -9,8 +9,8 @@
 在线 API 零门槛直连 × 可选独立本地引擎 · 一张画布打通「文 / 图 / 视 / 音 / 3D / 工具链」
 
 <p>
-  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.5">
-    <img src="https://img.shields.io/badge/最新版本-v0.3.5-10b981?style=flat-square" alt="最新版本 v0.3.5" />
+  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.15">
+    <img src="https://img.shields.io/badge/最新版本-v0.3.15-10b981?style=flat-square" alt="最新版本 v0.3.15" />
   </a>
   <img src="https://img.shields.io/badge/平台-Windows%20x64-2563eb?style=flat-square" alt="Windows x64" />
   <img src="https://img.shields.io/badge/技术栈-Rust%20%2B%20Tauri%202%20%2B%20React-475569?style=flat-square" alt="Rust + Tauri 2 + React" />
@@ -195,34 +195,34 @@ flowchart LR
 
 <a id="download"></a>
 
-## 📥 立即下载 `v0.3.5`
+## 📥 立即下载 `v0.3.15`
 
-> **当前最新版本：`v0.3.5`**（构建号 `20261210-v035-1`）| [查看完整 Release 说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.5)
+[查看 v0.3.15 更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.15) · 构建号 `20261218-v0315-1`
 
-| 下载文件 | 推荐人群与包含内容 | 大小 | 操作 |
-| :--- | :--- | ---: | :---: |
-| **Windows 安装程序（推荐）**<br />`NanjingAICanvas-0.3.5-x64-setup.exe` | **绝大多数用户首选** / 用户态静默安装，内置官方 `7zr.exe` 解压器、微软离线 WebView2 按需安装、防强杀保护与非破坏卸载（卸载完整保留项目、引擎与密钥），含对应开源源码归档 | `453.54 MiB` | [**GitHub 下载**](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.5/NanjingAICanvas-0.3.5-x64-setup.exe) / [**官方直连下载**](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.5/NanjingAICanvas-0.3.5-x64-setup.exe) |
-| **Windows 绿色免安装版**<br />`NanjingAICanvas-0.3.5-x64-portable.zip` | **便携 / 多版本并存用户** / 解压到任意可写目录双击 `南京AI画布.exe` 即可运行（内置官方 `7zr.exe` 解压器） | `37.72 MiB` | [**GitHub 下载**](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.5/NanjingAICanvas-0.3.5-x64-portable.zip) / [**官方直连下载**](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.5/NanjingAICanvas-0.3.5-x64-portable.zip) |
-| **主程序对应开源源码包**<br />`NanjingAICanvas-0.3.5-application-source.zip` | **AGPL-3.0 合规对应源代码** / 完整主程序与前端构建源码归档 | `8.30 MiB` | [**GitHub 下载**](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.5/NanjingAICanvas-0.3.5-application-source.zip) |
+| 下载文件 | 适用场景 | 大小 | 下载地址 |
+| --- | --- | ---: | --- |
+| **Windows 安装包**<br/>`NanjingAICanvas-0.3.15-x64-setup.exe` | 首次安装或覆盖更新，包含离线 WebView2 组件 | 454.47 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.15/NanjingAICanvas-0.3.15-x64-setup.exe) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.15/NanjingAICanvas-0.3.15-x64-setup.exe) |
+| **Windows 便携包**<br/>`NanjingAICanvas-0.3.15-x64-portable.zip` | 完整解压至可写目录，运行 南京AI画布.exe | 255.67 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.15/NanjingAICanvas-0.3.15-x64-portable.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.15/NanjingAICanvas-0.3.15-x64-portable.zip) |
+| **应用源码**<br/>`NanjingAICanvas-0.3.15-application-source.zip` | 查看或构建此版画布应用 | 8.73 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.15/NanjingAICanvas-0.3.15-application-source.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.15/NanjingAICanvas-0.3.15-application-source.zip) |
 
 <details>
-<summary><b>🔐 展开查看 SHA-256 完整性校验值与 v0.3.5 更新要点</b></summary>
+<summary><b>查看 SHA-256 校验值与 v0.3.15 更新要点</b></summary>
 
-#### v0.3.5 更新要点
-- **星流 API 现网契约全量同步与默认路由加固**：同步 `gpt-image-2.5`、`gpt-image-2.6（通用低价版）`、`muse-image`、`wan3.0`、`minimax-h3`、`seedance-2.5`、`seedance-2.5-flash`、`kling-4.0`、`gemini-omni-flash-1.2`、`muse-video` 等现网规格，默认视频模型切换为直通 `Seedance 2.5`，自动隐藏并下架 31 款退役旧型号。
-- **参考图魔数 MIME 识别与细粒度错误诊断**：修复伪装扩展名参考图（如 `.png` 实为 JPEG）导致的媒体格式报错，细分 7 类星流路由、授权与计费错误提示，并在「复制诊断信息」附上脱敏节点参数与错误上下文。
-- **更新下载跳转加固与主线能力合入**：白名单更新外链统一交由系统默认浏览器打开并提供剪贴板复制兜底；同步合入本机多人对白（Fish Drama3）、WebGL2 调色、PSD/3D Worker 与画布交互优化，完整继承 `v0.3.4` 工具引擎（22 模块）能力。
+- **普通节点直接生成**。点击图片、视频或音频节点的生成按钮后会直接提交，使用付费模型可能产生费用。请先查看底栏估算。批量分镜、助手和外部控制仍保留原有确认流程。
+- **视频积分随参数更新**。调整时长时，按秒计价的模型会同步更新底栏和模型列表中的估算，按条计价的模型仍按条显示。
+- **模型目录与用量**。画布按当前连接可用的模型和显示设置更新选择列表。用户中心按回执核对实际扣款，避免汇总延迟时漏记或重复计入。
+- **本机引擎自动检索**。设置页会区分未找到引擎和已找到但校验失败，并提示具体原因。
 
-#### SHA-256 校验值（对应 [`SHA256SUMS.txt`](./SHA256SUMS.txt)）
-```text
-81974375e06c940aa5fa93f971c86833b14e4f314420be4f9524ab5f84e0cff6  NanjingAICanvas-0.3.5-x64-setup.exe
-b721125115af2d015bcdf7893c0126333dd55e0304bb03ff3b674089a5923ba4  NanjingAICanvas-0.3.5-x64-portable.zip
-2cafa44ae66978f7a78c52c3eed4d0c8c11ae627d5827307c9b2d801092888ed  NanjingAICanvas-0.3.5-application-source.zip
+#### [SHA-256 校验表](./SHA256SUMS.txt)
+```
+0bc54ef1a221bf11954e4eff4a016c2a60021899557353038ec65ea6d95e34a8  NanjingAICanvas-0.3.15-x64-setup.exe
+48e60db821d2d6aa33da10d0fea4ed402ed4bc359e107dc8f717df305542e8bd  NanjingAICanvas-0.3.15-x64-portable.zip
+c580423253f367f7691331d8a87141a43d0c089b241002ff0624545c90ca8c1d  NanjingAICanvas-0.3.15-application-source.zip
 ```
 
-可在 PowerShell 中运行以下命令核对下载文件完整性：
+用 PowerShell 核对安装包的 SHA-256 值。
 ```powershell
-Get-FileHash -Algorithm SHA256 .\NanjingAICanvas-0.3.5-x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\NanjingAICanvas-0.3.15-x64-setup.exe
 ```
 
 </details>
@@ -233,7 +233,7 @@ Get-FileHash -Algorithm SHA256 .\NanjingAICanvas-0.3.5-x64-setup.exe
 
 ## 🚀 快速上手
 
-1. **安装并启动**：运行 `NanjingAICanvas-0.3.5-x64-setup.exe`（或解压绿色版后双击 `南京AI画布.exe`）。若系统缺少 WebView2，安装器会提示并可离线安装随包附带的微软官方组件。
+1. **安装并启动**：运行 `NanjingAICanvas-0.3.15-x64-setup.exe`（或解压绿色版后双击 `南京AI画布.exe`）。若系统缺少 WebView2，安装器会提示并可离线安装随包附带的微软官方组件。
 2. **设定本地目录**：首次启动按引导选择下载、缓存、项目与公共素材四个本地目录，你的全部作品均保存在自己掌控的硬盘位置。
 3. **配置在线 API（即可开用）**：打开「API 设置」，填入服务商 Key（默认推荐 **Astra 星流**，也支持自定义 OpenAI / Gemini 兼容服务商），即可立即体验文/图/视/音生成、智能反推与 AI 画布助手。
 4. **按需获取或挂载本地工具引擎（可选）**：打开 **「设置 → 本机引擎」** 可按需勾选安装单个工具模块或「一键全装」（官方直连支持断点续传），也可挂载已有本地引擎目录，画布将自动识别热插拔模块并解锁本地 GPU 节点。
