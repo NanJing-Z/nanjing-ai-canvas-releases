@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.17",
-  "appSha256": "b49347ff874ce0829e08d213b043597dc6ac29cf191596f69c1f2e5ac0c82eff",
-  "appPortableSha256": "2f1722e453cc8e6a715e7aa8d492390eb49895a3899f806401e57ac7ab2424c3",
+  "appVersion": "0.3.18",
+  "appSha256": "b8885c17088f23b14c6929187571dc32d747a77b817b65ad6c3e2678768422f3",
+  "appPortableSha256": "88142af5b1580f53c8d0deaf1c126e09352f49aa804c9e3effcff9a621077bc3",
   "engineVersion": "0.3.5",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,21 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-19T11:29:56Z",
-  "notes": "v0.3.17 接入星流模型目录 ETag/304 动态同步与本地快照，不再硬编码模型清单；补齐 kling-4.5-preview 与 mureka-v9.5 音乐模型契约并同步默认/替换与可见性设置。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip"
+  "publishedAt": "2026-12-19T12:04:50Z",
+  "notes": "v0.3.18 新增 Ed25519 验签与自动回滚的免重装增量补丁更新器（常规更新从 455 MiB 降至约 9.7 MiB，缩小 97.9%）。v0.3.17 及以下用户需本次升级最后一次。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.18/NanjingAICanvas-0.3.18-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.18/NanjingAICanvas-0.3.18-x64-portable.zip",
+  "appPatch": {
+    "schema": "nanjing-app-patch-v1",
+    "version": "0.3.18",
+    "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.18/NanjingAICanvas-0.3.18-app-patch.7z",
+    "bytes": 10131554,
+    "sha256": "cee0ebc4e1ca3b010c02195e00e47a19cedb462faedcebe12fbc0eb464291060",
+    "signature": "uRxY5YSn5e6TLyOrSsUdfVkE+cPs6g9CRpUqEOdwrz6bSVFsbGT/z3EIOEEb/Vg/aIV2Fz2PnjFDs70luqwTBw==",
+    "baseToolsHash": "d970aefe30b508663d85aee496998eea023b0890523e8bfc7c4ac512353db771",
+    "minAppVersion": "0.3.18",
+    "correspondingSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.18/NanjingAICanvas-0.3.18-application-source.zip",
+    "cpuToolsSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.18/NanjingAICanvas-0.3.18-x64-portable.zip",
+    "fileCount": 2
+  }
 }
