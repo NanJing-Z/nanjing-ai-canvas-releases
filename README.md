@@ -197,26 +197,26 @@ flowchart LR
 
 ## 📥 立即下载 `v0.3.17`
 
-[查看 v0.3.17 更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.17) · 构建号 `20261218-v0315-1`
+[查看 v0.3.17 更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.17) · 构建号 `20261219-v0317-1`
 
 | 下载文件 | 适用场景 | 大小 | 下载地址 |
 | --- | --- | ---: | --- |
-| **Windows 安装包**<br/>`NanjingAICanvas-0.3.17-x64-setup.exe` | 首次安装或覆盖更新，包含离线 WebView2 组件 | 454.48 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe) |
-| **Windows 便携包**<br/>`NanjingAICanvas-0.3.17-x64-portable.zip` | 完整解压至可写目录，运行 南京AI画布.exe | 255.22 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip) |
-| **应用源码**<br/>`NanjingAICanvas-0.3.17-application-source.zip` | 查看或构建此版画布应用 | 8.73 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-application-source.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-application-source.zip) |
+| **Windows 安装包**<br/>`NanjingAICanvas-0.3.17-x64-setup.exe` | 首次安装或覆盖更新，包含离线 WebView2 组件 | 454.49 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe) |
+| **Windows 便携包**<br/>`NanjingAICanvas-0.3.17-x64-portable.zip` | 完整解压至可写目录，运行 南京AI画布.exe | 255.39 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip) |
+| **应用源码**<br/>`NanjingAICanvas-0.3.17-application-source.zip` | 查看或构建此版画布应用 | 8.74 MiB | [官方下载](https://astraxingliu.com/downloads/nanjing-canvas/app/v0.3.17/NanjingAICanvas-0.3.17-application-source.zip) / [GitHub](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-application-source.zip) |
 
 <details>
 <summary><b>查看 SHA-256 校验值与 v0.3.17 更新要点</b></summary>
 
-- **按画布查看运行记录**。只显示当前项目的记录。已结束的记录可单独删除，也可以一次清理。清理记录不会删除已保存的素材。
-- **视频自动取回**。网络短暂中断或成片暂时无法读取时，画布会继续查询原任务并尝试保存结果，无需反复点击恢复。恢复不会重新提交生成请求。
-- **保留原任务**。无法自动取回时会保留任务信息，便于核对账单。原片已过期时，请先检查已下载的文件。
+- **星流模型目录自动同步**：接入 `ETag/304` 增量缓存与本地磁盘快照（`%LOCALAPPDATA%\nanjing-ai-canvas\plaza-cache\`），随星流网站模型池动态更新可见目录、推荐默认、替换建议与能力参数，不再依赖前端硬编码清单。
+- **新模型与规格对齐**：补齐 `kling-4.5-preview`（480P / 1080P，3–45 秒）、`mureka-v9.5-{song,instrumental,soundtrack}` 音乐契约与最新默认/下架映射，同步更新视频工具标签与模型可见性控制。
+- **合规与构建校验**：随包附带 `cpu-tools-source.zip` 与对应应用源码，安装包另附离线 WebView2 运行时；沿用工具子包 `v0.3.5`，44 卷本机引擎包未改动。
 
 #### [SHA-256 校验表](./SHA256SUMS.txt)
 ```
-855363dfbd4c5bcda28df62f7683d746283f2a99db163749f0372b9cc8755919  NanjingAICanvas-0.3.17-x64-setup.exe
-1bb4780ecf59e901ee37de6a16f2f3c32b57d79d7ea62e772a0e351f41e88638  NanjingAICanvas-0.3.17-x64-portable.zip
-ada9f7cf0bf9e43cb65330b3dd41193984ad2ee4406b2c338779cd9aa9ac0c0f  NanjingAICanvas-0.3.17-application-source.zip
+b49347ff874ce0829e08d213b043597dc6ac29cf191596f69c1f2e5ac0c82eff  NanjingAICanvas-0.3.17-x64-setup.exe
+2f1722e453cc8e6a715e7aa8d492390eb49895a3899f806401e57ac7ab2424c3  NanjingAICanvas-0.3.17-x64-portable.zip
+e70d4c61c7b327cecca631f3c7b9467ce61e83e2f046937e435de55cda67e378  NanjingAICanvas-0.3.17-application-source.zip
 ```
 
 用 PowerShell 核对安装包的 SHA-256 值。
