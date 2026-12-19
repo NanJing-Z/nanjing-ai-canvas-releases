@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.16",
-  "appSha256": "855363dfbd4c5bcda28df62f7683d746283f2a99db163749f0372b9cc8755919",
-  "appPortableSha256": "1bb4780ecf59e901ee37de6a16f2f3c32b57d79d7ea62e772a0e351f41e88638",
+  "appVersion": "0.3.17",
+  "appSha256": "b49347ff874ce0829e08d213b043597dc6ac29cf191596f69c1f2e5ac0c82eff",
+  "appPortableSha256": "2f1722e453cc8e6a715e7aa8d492390eb49895a3899f806401e57ac7ab2424c3",
   "engineVersion": "0.3.5",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-18T23:49:17Z",
-  "notes": "v0.3.16 运行记录按画布隔离，可删除已结束的记录。视频回传暂时失败时会自动重查原任务并继续保存，恢复不会重复提交。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.16/NanjingAICanvas-0.3.16-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.16/NanjingAICanvas-0.3.16-x64-portable.zip"
+  "publishedAt": "2026-12-19T11:29:56Z",
+  "notes": "v0.3.17 接入星流模型目录 ETag/304 动态同步与本地快照，不再硬编码模型清单；补齐 kling-4.5-preview 与 mureka-v9.5 音乐模型契约并同步默认/替换与可见性设置。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.17/NanjingAICanvas-0.3.17-x64-portable.zip"
 }
