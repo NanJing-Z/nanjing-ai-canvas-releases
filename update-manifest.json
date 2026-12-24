@@ -1,10 +1,10 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.33",
-  "appSha256": "43467cd6797564aa47a34cb3823ce3d6600ec9fd72e71b919b847ad1ab779bb7",
-  "appPortableSha256": "157550464d6f28007925337ddc5424cb3b128917b4e3925f472984b83a101162",
-  "engineVersion": "0.3.5",
-  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
+  "appVersion": "0.3.34",
+  "appSha256": "43d069703d56ee546f8e37b757a1c316b4ed1cb942a0bf52edaea271c8a40c6c",
+  "appPortableSha256": "946e2ed620d4d4c32f336f09c604feb4753db9a0244411f0cf0bb27c85382529",
+  "engineVersion": "0.3.6",
+  "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
   "toolEngineManifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
   "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
@@ -14,13 +14,13 @@
   "minAppVersion": "0.2.1",
   "subpacks": {
     "tools": {
-      "version": "0.3.5",
+      "version": "0.3.6",
       "cohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
-      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.5/",
+      "url": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
       "manifestUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "moduleCatalogUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/catalog.json",
       "minAppVersion": "0.3.12",
-      "notes": "v0.3.5 引擎核心增量升级（需主程序 >= v0.3.12）：同步 16GB 真源 28 工作流适配器与执行器、补签 54 份回执 exFAT 免疫 sampleSha256（卸载规划 <1.5s）、零 .pyc 与 RT-P0-01 清单兼容；其余 21 个 v0.3.4 工具模块保持不变。"
+      "notes": "本地工具改用完整核心，修复首次安装缺少运行文件的问题。其余 21 个模块保持不变，已就绪的工具无需重装。"
     },
     "generation": null
   },
@@ -38,21 +38,21 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-21T15:09:54.678Z",
-  "notes": "修复图片、视频和音频提示词选择 @ 引用后字号变化、光标错位和选中文字重影，普通输入框和放大编辑器均已修复。同步星流公开模型目录。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.33/NanjingAICanvas-0.3.33-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.33/NanjingAICanvas-0.3.33-x64-portable.zip",
+  "publishedAt": "2026-12-24T16:06:07Z",
+  "notes": "在线生成前按模型、时长和参考素材刷新预估积分。改进慢网素材上传和断网后的原单查询。换号或退出只影响当前应用。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-portable.zip",
   "appPatch": {
     "schema": "nanjing-app-patch-v1",
-    "version": "0.3.33",
-    "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.33/NanjingAICanvas-0.3.33-app-patch.7z",
-    "bytes": 10151660,
-    "sha256": "d948b7eae7ad52c1853911389d49b3b84d016910c5d85f460c789807dfe39d6b",
-    "signature": "CduJlBVFDCBxCLDAa2OzBSE6zczUxBdyqq90PimZ8fgjqSCIfxSKD7gpWBneyc8OkxO08Ts2WBckt0WB58c6CQ==",
+    "version": "0.3.34",
+    "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-app-patch.7z",
+    "bytes": 10211777,
+    "sha256": "5168f68e40e4f8f9be6da5462286b750ebed6619a8a8f78819fee326c73c6121",
+    "signature": "d8lcmECHkBIgYYKYM3kFnKW+p63Uk82GzH75uA8SWauB4egKQo+HiptICafC7LSSGQI9pLgnf9sMiM0XL6WbBA==",
     "baseToolsHash": "d970aefe30b508663d85aee496998eea023b0890523e8bfc7c4ac512353db771",
     "minAppVersion": "0.3.18",
-    "correspondingSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.33/NanjingAICanvas-0.3.33-application-source.zip",
+    "correspondingSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-application-source.zip",
     "cpuToolsSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.20/NanjingAICanvas-0.3.20-x64-portable.zip",
-    "fileCount": 2
+    "fileCount": 3
   }
 }

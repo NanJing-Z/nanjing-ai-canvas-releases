@@ -1,4 +1,5 @@
-b8885c17088f23b14c6929187571dc32d747a77b817b65ad6c3e2678768422f3  NanjingAICanvas-0.3.18-x64-setup.exe
-88142af5b1580f53c8d0deaf1c126e09352f49aa804c9e3effcff9a621077bc3  NanjingAICanvas-0.3.18-x64-portable.zip
-6d80bb1d4af3a77a927d1a5d4527ddccf8f41e693a2e8b3f9b0230375fbed1a6  NanjingAICanvas-0.3.18-application-source.zip
-cee0ebc4e1ca3b010c02195e00e47a19cedb462faedcebe12fbc0eb464291060  NanjingAICanvas-0.3.18-app-patch.7z
+5168f68e40e4f8f9be6da5462286b750ebed6619a8a8f78819fee326c73c6121  NanjingAICanvas-0.3.34-app-patch.7z
+389e2fe2e06843594553c8b153c79b93f62379f4b97b0e3046a5f62a86d8b276  NanjingAICanvas-0.3.34-application-source.zip
+43d069703d56ee546f8e37b757a1c316b4ed1cb942a0bf52edaea271c8a40c6c  NanjingAICanvas-0.3.34-x64-setup.exe
+946e2ed620d4d4c32f336f09c604feb4753db9a0244411f0cf0bb27c85382529  NanjingAICanvas-0.3.34-x64-portable.zip
+b49841500a400d8c7a761967523e1571edd3fc159b318eae7cbfc7d332174180  update-manifest.json
