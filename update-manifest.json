@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.3.34",
-  "appSha256": "43d069703d56ee546f8e37b757a1c316b4ed1cb942a0bf52edaea271c8a40c6c",
-  "appPortableSha256": "946e2ed620d4d4c32f336f09c604feb4753db9a0244411f0cf0bb27c85382529",
+  "appVersion": "0.4.3",
+  "appSha256": "4faf3a2640be780200c504250f51b7f7f2d27deafe46087f253eb799a6b46e1f",
+  "appPortableSha256": "b4510b6cbcc7faa984319fbc500e8624d4853d819f70e47bc13d31996eec2e7e",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,21 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-24T16:06:07Z",
-  "notes": "在线生成前按模型、时长和参考素材刷新预估积分。改进慢网素材上传和断网后的原单查询。换号或退出只影响当前应用。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-portable.zip",
-  "appPatch": {
-    "schema": "nanjing-app-patch-v1",
-    "version": "0.3.34",
-    "url": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-app-patch.7z",
-    "bytes": 10211777,
-    "sha256": "5168f68e40e4f8f9be6da5462286b750ebed6619a8a8f78819fee326c73c6121",
-    "signature": "d8lcmECHkBIgYYKYM3kFnKW+p63Uk82GzH75uA8SWauB4egKQo+HiptICafC7LSSGQI9pLgnf9sMiM0XL6WbBA==",
-    "baseToolsHash": "d970aefe30b508663d85aee496998eea023b0890523e8bfc7c4ac512353db771",
-    "minAppVersion": "0.3.18",
-    "correspondingSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-application-source.zip",
-    "cpuToolsSourceUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.20/NanjingAICanvas-0.3.20-x64-portable.zip",
-    "fileCount": 3
-  }
+  "publishedAt": "2026-12-27T13:48:18Z",
+  "notes": "启动时先显示莲花，画布就绪后再展开。空白画布仅隐藏左上角的项目名，保留工具栏和中央七个入口，可按 Ctrl+O 打开项目。「更多」菜单靠近窗口四边时会自动避让。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-portable.zip"
 }

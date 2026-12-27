@@ -9,13 +9,13 @@
 在线 API 零门槛直连 × 可选独立本地引擎 · 一张画布打通「文 / 图 / 视 / 音 / 3D / 工具链」
 
 <p>
-  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.34">
-    <img src="https://img.shields.io/badge/最新版本-v0.3.34-10b981?style=flat-square" alt="最新版本 v0.3.34" />
+  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.3">
+    <img src="https://img.shields.io/badge/最新版本-v0.4.3-10b981?style=flat-square" alt="最新版本 v0.4.3" />
   </a>
   <img src="https://img.shields.io/badge/平台-Windows%20x64-2563eb?style=flat-square" alt="Windows x64" />
   <img src="https://img.shields.io/badge/技术栈-Rust%20%2B%20Tauri%202%20%2B%20React-475569?style=flat-square" alt="Rust + Tauri 2 + React" />
   <img src="https://img.shields.io/badge/原生协议-Built--in%20MCP%20(stdio)-7c3aed?style=flat-square" alt="Built-in MCP" />
-  <img src="https://img.shields.io/badge/开源协议-AGPL--3.0-f59e0b?style=flat-square" alt="AGPL-3.0" />
+  <img src="https://img.shields.io/badge/应用许可-商业软件-f59e0b?style=flat-square" alt="商业软件" />
 </p>
 
 <p>
@@ -43,7 +43,7 @@
 ---
 
 > [!NOTE]
-> **仓库说明**：本仓库为 **南京 AI 画布** 的官方公开发布与自动更新通道，提供正式安装程序、绿色免安装版、引擎轻量编排补丁与 [`update-manifest.json`](./update-manifest.json) 自动更新清单（不含应用源码，随包内附符合开源协议要求的对应源码压缩包）。
+> 本仓库发布南京 AI 画布 Windows 安装版、便携版、[校验表](./SHA256SUMS.txt)和[更新清单](./update-manifest.json)。v0.4.3 使用随包附带的商业软件许可。历史版本的许可和文件见各自的发行页。
 
 ---
 
@@ -161,11 +161,11 @@
 | **🎨 多模态节点画布** | 文本 / 图片 / 视频 / 音频 / 3D / 分镜脚本全节点自由拖拽连线；连线流光动画、小地图导航、项目自动保存与版本回溯 | 无需 |
 | **☁️ 多服务商在线 API** | 默认推荐 **Astra 星流**，同时支持自定义 OpenAI / Gemini 兼容服务商；按账户保存密钥（Windows 凭据库）与模型显示偏好，支持实时积分账单与预算拦截 | 无需 |
 | **🔎 图片 / 视频智能反推** | 统一图片与视频反推工作台，支持指定视频时间区间分段分析与音轨副本提取，结果自动落入独立文本节点并保留原任务续跑能力 | 无需（在线模型） |
-| **✂️ 内置轻量媒体工具** | 软件内置 FFmpeg / gifski / Potrace 工具链：图片裁剪与调色、视频抽帧/拆音轨/导出 GIF、双图滑块对比、音频波形编辑与格式转换、图片转 SVG | 无需（开箱内置） |
-| **🛠️ 工具引擎子包能力** | 挂载「独立工具引擎子包」后解锁本地 GPU 批量处理：一键主体抠图、图层拆分转 PSD、图片超分、视频超分补帧、去字幕/水印、图片与视频深度图、参考调色、人声/伴奏分离、中文语义素材检索 | 挂载工具引擎子包 |
+| **✂️ 内置媒体工具** | 图片裁剪、双图对比、视频抽帧、音轨提取和格式转换 | 无需 |
+| **🛠️ 工具引擎子包能力** | 挂载「独立工具引擎子包」后解锁本地 GPU 批量处理：一键主体抠图、图层拆分转 PSD、图片超分、视频超分补帧、去字幕/水印、图片与视频深度图、人声/伴奏分离、中文语义素材检索 | 挂载工具引擎子包 |
 | **⚡ 生成引擎子包能力** | 挂载「本地生成引擎子包」后支持托管式 ComfyUI 工作流（本地文生图、图生图、图生视频、声音克隆等），支持 16GB 显存配方与参数快照冻结 | 挂载生成引擎子包 |
 | **🤖 可控 AI 创作助手** | 支持 `@` 引用画布节点 / 素材库 / 工作流、`/` 装载 Skill；原生支持多步骤建节点与连线、结果核验防丢失、扣费前确认卡片 | 无需（在线对话模型） |
-| **🔌 原生 MCP 协作接口** | 内置标准 `stdio` 协议（`南京AI画布.exe --mcp`），外部 AI 客户端（如 Claude / Codex / Antigravity）可直接读画布、查参数、换模型与提交创作任务 | 无需 |
+| **🔌 原生 MCP 协作接口** | 使用安装目录中的 `nanjing-mcp.exe` 连接 AI 客户端，按画布授权读取项目和执行操作 | 无需 |
 
 ---
 
@@ -177,38 +177,36 @@
 
 ```mermaid
 flowchart LR
-    App["南京 AI 画布 · 独立主程序 (~454 MB)<br/>Rust / Tauri 2 + React + 内置 CPU 工具链 + MCP"]
+    App["南京 AI 画布 · 独立主程序 (安装包 271.50 MiB)<br/>Rust / Tauri 2 + React + 内置 CPU 工具链 + MCP"]
 
     App -->|"即装即用"| Online["在线 API 渠道<br/>Astra 星流 / 自定义 OpenAI · Gemini 兼容接口"]
-    App -->|"即装即用"| Builtin["内置轻量媒体工具<br/>FFmpeg · gifski · Potrace · 对比 · 音频编辑"]
+    App -->|"即装即用"| Builtin["内置媒体工具<br/>抽帧 · 对比 · 音频编辑"]
     App -.->|"按需挂载（可选）"| Engine["统一本地大引擎包（共享 1 份 CUDA/ComfyUI Core）"]
 
-    Engine --> ToolsSub["工具引擎子包（档位 A · 独立版本）<br/>抠图 · 转PSD · 图片/视频超分补帧 · 去字幕 · 深度 · 调色 · 人声分离 · 语义检索"]
+    Engine --> ToolsSub["工具引擎子包（档位 A · 独立版本）<br/>抠图 · 转PSD · 图片/视频超分补帧 · 去字幕 · 深度 · 人声分离 · 语义检索"]
     Engine --> GenSub["生成引擎子包（按需扩展 · 独立版本）<br/>托管式 ComfyUI 文生图 / 图生视频 / 声音克隆 + L2 轻量工作流热补丁"]
 ```
 
-- **主程序与引擎互不干扰**：升级主程序（如 `v0.2.1 → v0.2.2`）仅需覆盖约 `454 MB` 的主程序包，无需重下或重装任何本地引擎与模型权重。
-- **双通道自动更新**：软件内置 SemVer 2.0.0 自动更新检测，读取本仓库 [`update-manifest.json`](./update-manifest.json) 分别提示主程序与引擎工作流补丁更新。
-- 更多分层维护细节详见 [ENGINE-SPLIT-GUIDE.md](./ENGINE-SPLIT-GUIDE.md)。
+- v0.4.3 提供完整应用包，已有本机引擎和模型无需重装。
+- 画布优先读取官网更新信息，GitHub 提供独立的[备用更新清单](./update-manifest.json)。
+- [早期引擎分层设计说明（v0.2.1）](./ENGINE-SPLIT-GUIDE.md)中的文件大小和版本仅供历史参考。
 
 ---
 
 <a id="download"></a>
 
-## 📥 立即下载 `v0.3.34`
+## 📥 立即下载 `v0.4.3`
 
-[查看更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.3.34)
+[查看更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.3) · [官网直连下载](https://astraxingliu.com/canvas)
 
-在线生成前按模型、时长和参考素材刷新预估积分。改进慢网素材上传和断网后的原单查询。换号或退出只影响当前应用。
+开屏动画结束后直接进入已就绪的画布。空白时保留主工具栏和中央七个入口，按 Ctrl+O 可打开已有项目。升级前请保存项目并退出画布。
 
 | 文件 | 用途 | 大小 |
 | --- | --- | ---: |
-| [Windows 安装包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-setup.exe) | 首次安装或覆盖升级 | 455.26 MiB |
-| [Windows 便携包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-x64-portable.zip) | 完整解压到可写目录后运行 | 256.07 MiB |
-| [应用补丁](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-app-patch.7z) | 供画布内自动更新 | 9.74 MiB |
-| [应用源码](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/NanjingAICanvas-0.3.34-application-source.zip) | 对应此版应用的 AGPL 源码 | 8.88 MiB |
+| [Windows 安装包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-setup.exe) | 首次安装或覆盖升级 | 271.50 MiB |
+| [Windows 便携包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-portable.zip) | 完整解压到可写目录后运行 | 291.46 MiB |
 
-[下载 SHA-256 校验表](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.3.34/SHA256SUMS.txt)
+[下载 SHA-256 校验表](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/SHA256SUMS.txt)
 
 ---
 
@@ -216,10 +214,10 @@ flowchart LR
 
 ## 🚀 快速上手
 
-1. **安装并启动**：运行 `NanjingAICanvas-0.3.34-x64-setup.exe`（或解压绿色版后双击 `南京AI画布.exe`）。若系统缺少 WebView2，安装器会提示并可离线安装随包附带的微软官方组件。
-2. **设定本地目录**：首次启动按引导选择下载、缓存、项目与公共素材四个本地目录，你的全部作品均保存在自己掌控的硬盘位置。
-3. **配置在线 API（即可开用）**：打开「API 设置」，填入服务商 Key（默认推荐 **Astra 星流**，也支持自定义 OpenAI / Gemini 兼容服务商），即可立即体验文/图/视/音生成、智能反推与 AI 画布助手。
-4. **按需获取或挂载本地工具引擎（可选）**：打开 **「设置 → 本机引擎」** 可按需勾选安装单个工具模块或「一键全装」（官方直连支持断点续传），也可挂载已有本地引擎目录，画布将自动识别热插拔模块并解锁本地 GPU 节点。
+1. 运行 `NanjingAICanvas-0.4.3-x64-setup.exe`，阅读并确认《使用说明》。缺少 WebView2 时，安装器可在确认后安装随包组件。便携版请完整解压到可写的新目录。
+2. 打开画布，双击空白处创建节点。项目与素材目录可在「设置 → 文件位置」中调整。
+3. 需要在线生成时，到「设置 → API 与模型」连接星流并选择模型。
+4. 需要本机功能时，在「设置 → 本机引擎」中自动检索已有引擎或接入对应子包。
 
 ---
 
@@ -227,15 +225,15 @@ flowchart LR
 
 ## 🤖 原生 MCP 接入
 
-画布自带标准 MCP `stdio` 服务端，无需额外配置端口或 Node 环境，即可让外部 AI Agent 直接操控当前打开的画布项目：
+画布自带 MCP `stdio` 服务。把下方路径换成实际安装目录，启动参数留空。
 
 ```json
 {
   "mcpServers": {
     "nanjing-canvas": {
       "type": "stdio",
-      "command": "C:/你的安装目录/南京AI画布.exe",
-      "args": ["--mcp"]
+      "command": "C:/你的安装目录/nanjing-mcp.exe",
+      "args": []
     }
   }
 }
