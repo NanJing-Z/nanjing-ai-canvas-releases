@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.4.4",
-  "appSha256": "406aa8e278e734834e4d38154048e19cfddd2251387fc05d4b79353a12721a63",
-  "appPortableSha256": "cd92a4d6834e3670f5a10b5e80e0a197b298f63bde451e7db848849cc1a684c3",
+  "appVersion": "0.4.5",
+  "appSha256": "385ee2528f579cdf9754744b0ecb711295ddfc15e08c24601784c6de6a8b8823",
+  "appPortableSha256": "9aec614b08a0f5fd3ad5485cc1dc6af5512f90fbf079a239a5b9c6a380ce54b8",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-28T08:28:05Z",
-  "notes": "提示词框支持右键粘贴、复制、剪切、撤销、重做和全选。首次右键粘贴文字，无需额外授权。简化参数菜单的选中样式。本机引擎设置支持分别选择生成子包和工具子包的目录，集中检索和检查更新。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.4/NanjingAICanvas-0.4.4-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.4/NanjingAICanvas-0.4.4-x64-portable.zip"
+  "publishedAt": "2026-12-28T15:56:39Z",
+  "notes": "图片和视频的比例、分辨率等选项集中在「画面规格」。GPT Image 2.6 可在普通图片、透明 PNG 和 GIF 动图间切换，保留所选比例和分辨率。本机生成也使用同一入口。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.5/NanjingAICanvas-0.4.5-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.5/NanjingAICanvas-0.4.5-x64-portable.zip"
 }
