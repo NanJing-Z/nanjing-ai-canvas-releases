@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.4.3",
-  "appSha256": "4faf3a2640be780200c504250f51b7f7f2d27deafe46087f253eb799a6b46e1f",
-  "appPortableSha256": "b4510b6cbcc7faa984319fbc500e8624d4853d819f70e47bc13d31996eec2e7e",
+  "appVersion": "0.4.4",
+  "appSha256": "406aa8e278e734834e4d38154048e19cfddd2251387fc05d4b79353a12721a63",
+  "appPortableSha256": "cd92a4d6834e3670f5a10b5e80e0a197b298f63bde451e7db848849cc1a684c3",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-27T13:48:18Z",
-  "notes": "启动时先显示莲花，画布就绪后再展开。空白画布仅隐藏左上角的项目名，保留工具栏和中央七个入口，可按 Ctrl+O 打开项目。「更多」菜单靠近窗口四边时会自动避让。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.3/NanjingAICanvas-0.4.3-x64-portable.zip"
+  "publishedAt": "2026-12-28T08:28:05Z",
+  "notes": "提示词框支持右键粘贴、复制、剪切、撤销、重做和全选。首次右键粘贴文字，无需额外授权。简化参数菜单的选中样式。本机引擎设置支持分别选择生成子包和工具子包的目录，集中检索和检查更新。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.4/NanjingAICanvas-0.4.4-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.4/NanjingAICanvas-0.4.4-x64-portable.zip"
 }
