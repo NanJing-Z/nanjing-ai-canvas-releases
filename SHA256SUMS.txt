@@ -1,3 +1,3 @@
-9aec614b08a0f5fd3ad5485cc1dc6af5512f90fbf079a239a5b9c6a380ce54b8  NanjingAICanvas-0.4.5-x64-portable.zip
-385ee2528f579cdf9754744b0ecb711295ddfc15e08c24601784c6de6a8b8823  NanjingAICanvas-0.4.5-x64-setup.exe
-31d24435b9f063d94365810533551e8c129d0c5cf56397334c537dd666ac3eb0  update-manifest.json
+b26a85608145cde94b93019ab8b758172cdb6fa42dd3a89f35a0ba4ced154dce  NanjingAICanvas-0.4.6-x64-portable.zip
+af0c3b63b91b367cb92fa2fd29bb9f5b51c71fcba96021baa85ec5f3d6a95af2  NanjingAICanvas-0.4.6-x64-setup.exe
+f285daf14d52fdea3eced7a2fa8593f253124feb8414a5241f0998d1d4462a03  update-manifest.json

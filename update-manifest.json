@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.4.5",
-  "appSha256": "385ee2528f579cdf9754744b0ecb711295ddfc15e08c24601784c6de6a8b8823",
-  "appPortableSha256": "9aec614b08a0f5fd3ad5485cc1dc6af5512f90fbf079a239a5b9c6a380ce54b8",
+  "appVersion": "0.4.6",
+  "appSha256": "af0c3b63b91b367cb92fa2fd29bb9f5b51c71fcba96021baa85ec5f3d6a95af2",
+  "appPortableSha256": "b26a85608145cde94b93019ab8b758172cdb6fa42dd3a89f35a0ba4ced154dce",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-28T15:56:39Z",
-  "notes": "图片和视频的比例、分辨率等选项集中在「画面规格」。GPT Image 2.6 可在普通图片、透明 PNG 和 GIF 动图间切换，保留所选比例和分辨率。本机生成也使用同一入口。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.5/NanjingAICanvas-0.4.5-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.5/NanjingAICanvas-0.4.5-x64-portable.zip"
+  "publishedAt": "2026-12-30T07:14:10Z",
+  "notes": "图层转 PSD 新增分层工作台，可精修图层、撤销和恢复，导出时可选保存位置。视频节点根据输入素材显示编辑和延长选项，可灵 480p 样片可从上方工具栏转为 1080p。切换模型时保留兼容的素材和设置。在线功能以当前账号可用范围为准。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.6/NanjingAICanvas-0.4.6-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.6/NanjingAICanvas-0.4.6-x64-portable.zip"
 }
