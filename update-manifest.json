@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.4.6",
-  "appSha256": "af0c3b63b91b367cb92fa2fd29bb9f5b51c71fcba96021baa85ec5f3d6a95af2",
-  "appPortableSha256": "b26a85608145cde94b93019ab8b758172cdb6fa42dd3a89f35a0ba4ced154dce",
+  "appVersion": "0.4.7",
+  "appSha256": "7873185da07c723c65d12c9d1f5499c3654797a863b5217824fa13172626967a",
+  "appPortableSha256": "7864c1f71e323e2bc2c1f321fd6b13fc63e4d2c7cb68d53848402d2ed7c6ebf6",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-30T07:14:10Z",
-  "notes": "图层转 PSD 新增分层工作台，可精修图层、撤销和恢复，导出时可选保存位置。视频节点根据输入素材显示编辑和延长选项，可灵 480p 样片可从上方工具栏转为 1080p。切换模型时保留兼容的素材和设置。在线功能以当前账号可用范围为准。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.6/NanjingAICanvas-0.4.6-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.6/NanjingAICanvas-0.4.6-x64-portable.zip"
+  "publishedAt": "2026-12-30T13:36:38Z",
+  "notes": "修复参考图实际格式与扩展名不符时视频生成失败的问题，旧项目无需手动转图。修复音乐标签下方的灰色滚动条。视频超分按账号和片长显示可用规格。简化视频参考区，统一图片工具的菜单和搜索标记，优化分层精修、PSD 导出和下载反馈。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.7/NanjingAICanvas-0.4.7-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.7/NanjingAICanvas-0.4.7-x64-portable.zip"
 }
