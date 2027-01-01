@@ -9,8 +9,8 @@
 在线 API 零门槛直连 × 可选独立本地引擎 · 一张画布打通「文 / 图 / 视 / 音 / 3D / 工具链」
 
 <p>
-  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.9">
-    <img src="https://img.shields.io/badge/最新版本-v0.4.9-10b981?style=flat-square" alt="最新版本 v0.4.9" />
+  <a href="https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.10">
+    <img src="https://img.shields.io/badge/最新版本-v0.4.10-10b981?style=flat-square" alt="最新版本 v0.4.10" />
   </a>
   <img src="https://img.shields.io/badge/平台-Windows%20x64-2563eb?style=flat-square" alt="Windows x64" />
   <img src="https://img.shields.io/badge/技术栈-Rust%20%2B%20Tauri%202%20%2B%20React-475569?style=flat-square" alt="Rust + Tauri 2 + React" />
@@ -43,7 +43,7 @@
 ---
 
 > [!NOTE]
-> 本仓库发布南京 AI 画布 Windows 安装版、便携版、[校验表](./SHA256SUMS.txt)和[更新清单](./update-manifest.json)。v0.4.9 使用随包附带的商业软件许可。历史版本的许可和文件见各自的发行页。
+> 本仓库发布南京 AI 画布 Windows 安装版、便携版、[校验表](./SHA256SUMS.txt)和[更新清单](./update-manifest.json)。v0.4.10 使用随包附带的商业软件许可。历史版本的许可和文件见各自的发行页。
 
 ---
 
@@ -177,7 +177,7 @@
 
 ```mermaid
 flowchart LR
-    App["南京 AI 画布 · 独立主程序 (安装包 271.89 MiB)<br/>Rust / Tauri 2 + React + 内置 CPU 工具链 + MCP"]
+    App["南京 AI 画布 · 独立主程序 (安装包 271.90 MiB)<br/>Rust / Tauri 2 + React + 内置 CPU 工具链 + MCP"]
 
     App -->|"即装即用"| Online["在线 API 渠道<br/>Astra 星流 / 自定义 OpenAI · Gemini 兼容接口"]
     App -->|"即装即用"| Builtin["内置媒体工具<br/>抽帧 · 对比 · 音频编辑"]
@@ -187,7 +187,7 @@ flowchart LR
     Engine --> GenSub["生成引擎子包（按需扩展 · 独立版本）<br/>托管式 ComfyUI 文生图 / 图生视频 / 声音克隆 + L2 轻量工作流热补丁"]
 ```
 
-- v0.4.9 提供完整应用包，已有本机引擎和模型无需重装。
+- v0.4.10 提供完整应用包，已有本机引擎和模型无需重装。
 - 画布优先读取官网更新信息，GitHub 提供独立的[备用更新清单](./update-manifest.json)。
 - [早期引擎分层设计说明（v0.2.1）](./ENGINE-SPLIT-GUIDE.md)中的文件大小和版本仅供历史参考。
 
@@ -195,18 +195,18 @@ flowchart LR
 
 <a id="download"></a>
 
-## 📥 立即下载 `v0.4.9`
+## 📥 立即下载 `v0.4.10`
 
-[查看更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.9) · [官网直连下载](https://astraxingliu.com/canvas)
+[查看更新说明](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/tag/v0.4.10) · [官网直连下载](https://astraxingliu.com/canvas)
 
-新增深色配色与状态灯实时更新提醒；同步星流账号动态视频规格、实时报价与 Seedance 错误分类；修复首尾帧连线与画布滚轮滚动；去除普通生图与视频节点冗余的二次确认弹窗；精简音频节点界面，移除冗余按钮排与本机音色弹窗，保留底部「自动音色 · MP3/WAV」胶囊与音色顺序核对浮窗。升级前请保存项目并退出画布。
+核心性能与创作流大升级：优化画布大工程拖拽流畅度与撤销恢复性能；新增多选及编组一键批量提交（带费用汇总与安全限流）、顶栏星流余额与限额实时胶囊、点击节点不抢焦点的智能快捷键体验，并加固星流异常任务恢复与防重复扣费机制。升级前请保存项目并退出画布。
 
 | 文件 | 用途 | 大小 |
 | --- | --- | ---: |
-| [Windows 安装包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.9/NanjingAICanvas-0.4.9-x64-setup.exe) | 首次安装或覆盖升级 | 271.89 MiB |
-| [Windows 便携包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.9/NanjingAICanvas-0.4.9-x64-portable.zip) | 完整解压到可写目录后运行 | 291.72 MiB |
+| [Windows 安装包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.10/NanjingAICanvas-0.4.10-x64-setup.exe) | 首次安装或覆盖升级 | 271.90 MiB |
+| [Windows 便携包](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.10/NanjingAICanvas-0.4.10-x64-portable.zip) | 完整解压到可写目录后运行 | 291.74 MiB |
 
-[下载 SHA-256 校验表](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.9/SHA256SUMS.txt)
+[下载 SHA-256 校验表](https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.10/SHA256SUMS.txt)
 
 ---
 
@@ -214,7 +214,7 @@ flowchart LR
 
 ## 🚀 快速上手
 
-1. 运行 `NanjingAICanvas-0.4.9-x64-setup.exe`，阅读并确认《使用说明》。缺少 WebView2 时，安装器可在确认后安装随包组件。便携版请完整解压到可写的新目录。
+1. 运行 `NanjingAICanvas-0.4.10-x64-setup.exe`，阅读并确认《使用说明》。缺少 WebView2 时，安装器可在确认后安装随包组件。便携版请完整解压到可写的新目录。
 2. 打开画布，双击空白处创建节点。项目与素材目录可在「设置 → 文件位置」中调整。
 3. 需要在线生成时，到「设置 → API 与模型」连接星流并选择模型。
 4. 需要本机功能时，在「设置 → 本机引擎」中自动检索已有引擎或接入对应子包。

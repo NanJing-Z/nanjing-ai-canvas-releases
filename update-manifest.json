@@ -1,8 +1,8 @@
 {
   "schema": "nanjing-update-manifest-v2",
-  "appVersion": "0.4.9",
-  "appSha256": "cf301e62a28e707d2203a33ca8a06cf66faf6c5c71a13c6f680775b439f49937",
-  "appPortableSha256": "f7c03f2a2a826818ea29eae4d87abd54c8e932ffd5ab21f7ff77f2bb55e9d9b6",
+  "appVersion": "0.4.10",
+  "appSha256": "8e9b62567b0127b2ead2c8ca190d8f9c884b6328edf29a0420d1b4a2d0e621e3",
+  "appPortableSha256": "d72bedf49cc410fd27d9f62efce746cbb017f2923909516370c2b50f4bd6c6ec",
   "engineVersion": "0.3.6",
   "engineUrl": "https://astraxingliu.com/downloads/nanjing-canvas/modules/v0.3.6/",
   "engineCohort": "0.1.0-unified-engine-cohort-1-9f9cd99cbfa0ef6bb0da80ea",
@@ -38,8 +38,8 @@
     "updatedAt": "2026-12-19"
   },
   "mirrors": [],
-  "publishedAt": "2026-12-31T14:39:16Z",
-  "notes": "新增深色配色与状态灯实时更新提醒，同步星流账号动态视频规格与实时报价，去除普通生图/视频节点冗余二次确认弹窗，并精简音频节点界面（移除冗余「本机音色 / 素材库 / 核对编号」按钮排与弹窗，保留底部「自动音色 · MP3/WAV」浮层内的音色顺序核对）。",
-  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.9/NanjingAICanvas-0.4.9-x64-setup.exe",
-  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.9/NanjingAICanvas-0.4.9-x64-portable.zip"
+  "publishedAt": "2027-01-01T09:43:27Z",
+  "notes": "核心性能与创作流大升级：优化画布大工程拖拽流畅度与撤销恢复性能；新增多选及编组一键批量提交（带费用汇总与安全限流）、顶栏星流余额与限额实时胶囊、点击节点不抢焦点的智能快捷键体验，并加固星流异常任务恢复与防重复扣费机制。",
+  "appUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.10/NanjingAICanvas-0.4.10-x64-setup.exe",
+  "appPortableUrl": "https://github.com/NanJing-Z/nanjing-ai-canvas-releases/releases/download/v0.4.10/NanjingAICanvas-0.4.10-x64-portable.zip"
 }
